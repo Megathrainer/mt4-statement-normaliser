@@ -1,0 +1,8 @@
+{
+    "input_file": "Combined",
+    "output_file": "a",
+
+    "volume": 12.5,
+    "contract_size": 1,
+    "risk_pts": 40
+}
